@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DÍA NATURAL - Paseos caninos profesionales con enfoque 8D en Trujillo, Perú. Regulación emocional y bienestar integral para tu perro.">
+    <meta name="keywords" content="paseos caninos, paseadores de perros, Trujillo, bienestar animal, regulación emocional, perros">
+    <meta name="author" content="Zanahoy-ya!">
+    
+    <title>DÍA NATURAL | Paseos Caninos 8D | Zanahoy-ya!</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html#hero">
+                        <span class="logo-icon">🥕</span>
+                        <span class="logo-text">Zanahoy-ya!</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html#hero" class="nav-link">Inicio</a></li>
+                    <li><a href="index.html#about" class="nav-link">Nosotros</a></li>
+                    <li><a href="index.html#profiles" class="nav-link">Perfiles</a></li>
+                    <li><a href="index.html#services" class="nav-link">Servicios</a></li>
+                    <li class="nav-select-wrapper">
+                        <select class="nav-select" id="servicesSelect" onchange="if(this.value) window.location.href=this.value">
+                            <option value="">Nuestros Servicios</option>
+                            <option value="telemedicina.html">Telemedicina</option>
+                            <option value="ecommerce.html">Ecommerce 8D</option>
+                            <option value="dia-natural.html#precios" selected>Día Natural</option>
+                            <option value="educacion.html">Educación</option>
+                        </select>
+                    </li>
+                    <li><a href="index.html#contact" class="nav-link">Contacto</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="index.html#register" class="btn btn-primary">Únete Ahora</a>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero dia-natural-hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content centered">
+                <div class="hero-text centered">
+                    <span class="badge">Paseos Caninos Profesionales</span>
+                    <h1 class="hero-title">
+                        DÍA NATURAL
+                    </h1>
+                    <p class="hero-subtitle">Paseos con Enfoque 8D</p>
+                    <p class="hero-description">
+                        Mucho más que caminar. Paseos diseñados para regular la emoción, la mente y el bienestar de tu perro.
+                    </p>
+                    <div class="hero-info">
+                        <span class="info-item">Trujillo, Perú</span>
+                        <span class="info-divider">•</span>
+                        <span class="info-item">Atención por WhatsApp</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concepto Section -->
+    <section class="concept-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Nuestro Servicio</span>
+                <h2 class="section-title">
+                    ¿Qué es <span class="gradient-text">DÍA NATURAL?</span>
+                </h2>
+            </div>
+            
+            <div class="concept-content">
+                <p class="lead-text">
+                    DÍA NATURAL es un servicio profesional de paseos caninos que entiende a tu perro como un ser cognitivo y emocional, no como una máquina de ejercicio.
+                </p>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <h4>Reducir Estrés y Ansiedad</h4>
+                        <p>Técnicas profesionales de regulación emocional</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4>Mejorar Bienestar Emocional</h4>
+                        <p>Paseos adaptados a las necesidades individuales</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4>Respetar Ritmos y Límites</h4>
+                        <p>Cada perro tiene su propio proceso</p>
+                    </div>
+                </div>
+
+                <div class="philosophy-box">
+                    <h3>Nuestra Filosofía</h3>
+                    <div class="philosophy-items">
+                        <div class="philosophy-item">
+                            <span class="philosophy-label">No buscamos</span>
+                            <p>Cansar</p>
+                        </div>
+                        <div class="philosophy-divider">→</div>
+                        <div class="philosophy-item">
+                            <span class="philosophy-label">Buscamos</span>
+                            <p>Regular y Cuidar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferencia Section -->
+    <section class="difference-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Enfoque Científico</span>
+                <h2 class="section-title">
+                    ¿Por qué Nuestros Paseos son <span class="gradient-text">Diferentes?</span>
+                </h2>
+            </div>
+            
+            <div class="comparison-wrapper">
+                <div class="comparison-box traditional">
+                    <h3>Enfoque Tradicional</h3>
+                    <ul>
+                        <li>Enfocado en distancia</li>
+                        <li>Medido solo por tiempo</li>
+                        <li>Objetivo: "quemar energía"</li>
+                    </ul>
+                </div>
+                
+                <div class="comparison-box dia-natural">
+                    <h3>DÍA NATURAL</h3>
+                    <p class="approach-label">Enfoque Científico 8D</p>
+                    <p>8 Dimensiones de Bienestar Animal, aplicado por el ecosistema ZANAHOY-YA</p>
+                    <div class="approach-benefits">
+                        <span>Más seguros</span>
+                        <span>Más respetuosos</span>
+                        <span>Más efectivos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8 Dimensiones Section -->
+    <section class="dimensions-walk-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Metodología 8D</span>
+                <h2 class="section-title">
+                    Las 8 Dimensiones en <span class="gradient-text">Cada Paseo</span>
+                </h2>
+            </div>
+            
+            <div class="dimensions-walk-grid">
+                <div class="dimension-walk-card">
+                    <div class="dimension-icon">01</div>
+                    <h4>Comportamiento</h4>
+                    <p>Observamos y respetamos sus patrones</p>
+                </div>
+                
+                <div class="dimension-walk-card">
+                    <div class="dimension-icon">02</div>
+                    <h4>Entorno</h4>
+                    <p>Elegimos rutas que reduzcan estrés</p>
+                </div>
+                
+                <div class="dimension-walk-card">
+                    <div class="dimension-icon">03</div>
+                    <h4>Cognición</h4>
+                    <p>Permitimos explorar, oler y decidir</p>
+                </div>
+                
+                <div class="dimension-walk-card">
+                    <div class="dimension-icon">04</div>
+                    <h4>Emoción</h4>
+                    <p>Buscamos que termine más calmado</p>
+                </div>
+                
+                <div class="dimension-walk-card">
+                    <div class="dimension-icon">05</div>
+                    <h4>Agencia</h4>
+                    <p>Tu perro tiene voz durante el paseo</p>
+                </div>
+                
+                <div class="dimension-walk-card">
+                    <div class="dimension-icon">06</div>
+                    <h4>Vínculo</h4>
+                    <p>Generamos confianza y seguridad</p>
+                </div>
+                
+                <div class="dimension-walk-card">
+                    <div class="dimension-icon">07</div>
+                    <h4>Expresión Significativa</h4>
+                    <p>Leemos sus señales</p>
+                </div>
+                
+                <div class="dimension-walk-card">
+                    <div class="dimension-icon">08</div>
+                    <h4>Soberanía</h4>
+                    <p>Respetamos límites físicos y emocionales</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Para Quién Section -->
+    <section class="ideal-for-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Servicio Personalizado</span>
+                <h2 class="section-title">
+                    ¿Para Qué Perros es <span class="gradient-text">Ideal?</span>
+                </h2>
+                <p class="section-description">El paseo se adapta al perro, no al revés</p>
+            </div>
+            
+            <div class="ideal-for-grid">
+                <div class="ideal-card">
+                    <h4>Perros Ansiosos o Reactivos</h4>
+                    <p>Técnicas de regulación emocional especializadas</p>
+                </div>
+                <div class="ideal-card">
+                    <h4>Perros Jóvenes con Energía</h4>
+                    <p>Canalización saludable de su vitalidad</p>
+                </div>
+                <div class="ideal-card">
+                    <h4>Perros Adultos o Senior</h4>
+                    <p>Ritmo adaptado a sus necesidades</p>
+                </div>
+                <div class="ideal-card">
+                    <h4>Perros que Pasan Horas Solos</h4>
+                    <p>Estimulación y compañía profesional</p>
+                </div>
+                <div class="ideal-card">
+                    <h4>Tutores que Trabajan o Estudian</h4>
+                    <p>Solución confiable para el bienestar de tu perro</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lo que NO hacemos -->
+    <section class="no-do-section">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">
+                    Lo que <span class="gradient-text">NO Hacemos</span>
+                </h2>
+            </div>
+            
+            <div class="no-do-grid">
+                <div class="no-do-item">
+                    <div class="no-icon">✕</div>
+                    <p>No usamos castigos</p>
+                </div>
+                <div class="no-do-item">
+                    <div class="no-icon">✕</div>
+                    <p>No tiramos de la correa</p>
+                </div>
+                <div class="no-do-item">
+                    <div class="no-icon">✕</div>
+                    <p>No forzamos socialización</p>
+                </div>
+                <div class="no-do-item">
+                    <div class="no-icon">✕</div>
+                    <p>No hacemos adiestramiento</p>
+                </div>
+                <div class="no-do-item">
+                    <div class="no-icon">✕</div>
+                    <p>No tratamos a todos igual</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section class="services-walk-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Planes Disponibles</span>
+                <h2 class="section-title">
+                    Nuestros <span class="gradient-text">Servicios</span>
+                </h2>
+            </div>
+            
+            <div class="services-walk-grid">
+                <div class="service-walk-card">
+                    <h3>Paseo Individual Regulatorio</h3>
+                    <p>Atención exclusiva adaptada a las necesidades específicas de tu perro</p>
+                </div>
+                
+                <div class="service-walk-card">
+                    <h3>Paseo en Dupla Compatible</h3>
+                    <p>Dos perros con perfiles compatibles, supervisados profesionalmente</p>
+                </div>
+                
+                <div class="service-walk-card highlighted">
+                    <h3>Paseo Terapéutico</h3>
+                    <p>Por derivación profesional, para casos que requieren atención especializada</p>
+                </div>
+            </div>
+
+            <div class="duration-info">
+                <h3>Duraciones Disponibles</h3>
+                <div class="duration-options">
+                    <div class="duration-option">
+                        <span class="duration-time">30 min</span>
+                    </div>
+                    <div class="duration-option">
+                        <span class="duration-time">45 min</span>
+                    </div>
+                    <div class="duration-option">
+                        <span class="duration-time">60 min</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipo Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Profesionales Certificados</span>
+                <h2 class="section-title">
+                    ¿Quiénes Pasean a tu <span class="gradient-text">Perro?</span>
+                </h2>
+            </div>
+            
+            <div class="team-content">
+                <p class="lead-text">
+                    Nuestros paseadores son <strong>Agentes de Bienestar Canino</strong>, formados profesionalmente en:
+                </p>
+                
+                <div class="training-grid">
+                    <div class="training-card">
+                        <h4>Lectura de Señales Caninas</h4>
+                        <p>Interpretación profesional del lenguaje corporal</p>
+                    </div>
+                    <div class="training-card">
+                        <h4>Regulación Emocional</h4>
+                        <p>Técnicas científicas de manejo de estrés</p>
+                    </div>
+                    <div class="training-card">
+                        <h4>Neurociencia Animal Básica</h4>
+                        <p>Fundamentos del comportamiento canino</p>
+                    </div>
+                    <div class="training-card">
+                        <h4>Ética y Respeto</h4>
+                        <p>Principios de bienestar animal aplicados</p>
+                    </div>
+                </div>
+
+                <div class="protocol-badge">
+                    <p>Todos siguen un <strong>Protocolo Profesional 8D</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promesa Section -->
+    <section class="promise-section">
+        <div class="container">
+            <div class="promise-content">
+                <h2>Nuestra Promesa</h2>
+                <div class="promise-text">
+                    <p class="promise-line">Tu perro volverá del paseo</p>
+                    <p class="promise-highlight">más tranquilo,</p>
+                    <p class="promise-highlight">más regulado,</p>
+                    <p class="promise-highlight">y mejor comprendido.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto CTA -->
+    <section class="contact-cta-section">
+        <div class="container">
+            <div class="contact-cta-wrapper">
+                <h2>Contáctanos</h2>
+                <p>Agenda el primer paseo para tu perro</p>
+                
+                <div class="contact-cta-info">
+                    <div class="contact-info-item">
+                        <h4>WhatsApp</h4>
+                        <a href="https://wa.me/51979294509?text=Hola,%20quiero%20información%20sobre%20DÍA%20NATURAL" target="_blank" class="btn btn-primary btn-lg">979294509</a>
+                    </div>
+                    <div class="contact-info-item">
+                        <h4>Ubicación</h4>
+                        <p>Trujillo, Perú</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planes y Precios Section -->
+    <section id="precios" class="pricing-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Planes y Precios</span>
+                <h2 class="section-title">
+                    DÍA NATURAL – <span class="gradient-text">Paseos con Enfoque 8D</span>
+                </h2>
+                <p class="section-description">
+                    Los precios reflejan intervención de bienestar, no solo tiempo de paseo.
+                </p>
+            </div>
+
+            <!-- Planes Semanales -->
+            <div class="pricing-category">
+                <h3 class="category-title">🐾 Planes Semanales</h3>
+                
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="plan-badge">Básico</div>
+                        <h4 class="plan-name">🌱 Plan Regulación Básica</h4>
+                        <p class="plan-subtitle">Ideal para perros con rutina estable</p>
+                        
+                        <ul class="plan-features">
+                            <li>3 paseos por semana</li>
+                            <li>30 minutos cada paseo</li>
+                            <li>Enfoque regulatorio 8D</li>
+                            <li>Reporte breve post-paseo</li>
+                        </ul>
+                        
+                        <div class="plan-price">
+                            <span class="price-amount">S/ 45 – 60</span>
+                            <span class="price-period">semanal</span>
+                        </div>
+                    </div>
+
+                    <div class="pricing-card featured">
+                        <div class="plan-badge recommended">Recomendado</div>
+                        <h4 class="plan-name">🌿 Plan Regulación Activa</h4>
+                        <p class="plan-subtitle">Ideal para perros jóvenes o con ansiedad leve</p>
+                        
+                        <ul class="plan-features">
+                            <li>5 paseos por semana</li>
+                            <li>45 minutos cada paseo</li>
+                            <li>Ajuste de rutas y estímulos</li>
+                            <li>Reporte 8D + recomendación</li>
+                        </ul>
+                        
+                        <div class="plan-price">
+                            <span class="price-amount">S/ 75 – 100</span>
+                            <span class="price-period">semanal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Planes Mensuales -->
+            <div class="pricing-category">
+                <h3 class="category-title">🐾 Planes Mensuales</h3>
+                
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="plan-badge">Continuo</div>
+                        <h4 class="plan-name">🌼 Plan Bienestar Continuo</h4>
+                        <p class="plan-subtitle">Prevención y regulación sostenida</p>
+                        
+                        <ul class="plan-features">
+                            <li>3 paseos por semana (12 al mes)</li>
+                            <li>30 minutos</li>
+                            <li>Seguimiento de patrones</li>
+                            <li>Reporte semanal al tutor</li>
+                        </ul>
+                        
+                        <div class="plan-price">
+                            <span class="price-amount">S/ 180 – 200</span>
+                            <span class="price-period">mensual</span>
+                        </div>
+                    </div>
+
+                    <div class="pricing-card featured">
+                        <div class="plan-badge recommended">El Más Elegido</div>
+                        <h4 class="plan-name">🌳 Plan Bienestar Integral</h4>
+                        <p class="plan-subtitle">Ideal para tutores que trabajan</p>
+                        
+                        <ul class="plan-features">
+                            <li>5 paseos por semana (20 al mes)</li>
+                            <li>45 minutos</li>
+                            <li>Intervención cognitiva + emocional</li>
+                            <li>Reporte semanal + alerta temprana</li>
+                        </ul>
+                        
+                        <div class="plan-price">
+                            <span class="price-amount">S/ 300 – 350</span>
+                            <span class="price-period">mensual</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Packs de Regulación -->
+            <div class="pricing-category">
+                <h3 class="category-title">🧠 Packs de Regulación (intervención específica)</h3>
+                
+                <div class="pricing-grid">
+                    <div class="pricing-card special">
+                        <div class="plan-badge">Especializado</div>
+                        <h4 class="plan-name">🔹 Pack Regulación Emocional</h4>
+                        <p class="plan-subtitle">Para perros ansiosos, reactivos o en adaptación</p>
+                        
+                        <ul class="plan-features">
+                            <li>10 paseos individuales</li>
+                            <li>45–60 minutos</li>
+                            <li>Evaluación inicial</li>
+                            <li>Observación de vocalizaciones</li>
+                            <li>Recomendaciones personalizadas</li>
+                        </ul>
+                        
+                        <div class="plan-price">
+                            <span class="price-amount">S/ 200 – 250</span>
+                            <span class="price-period">pack completo</span>
+                        </div>
+                    </div>
+
+                    <div class="pricing-card special">
+                        <div class="plan-badge">Especializado</div>
+                        <h4 class="plan-name">🔹 Pack Transición y Adaptación</h4>
+                        <p class="plan-subtitle">Mudanza, nuevo tutor, nuevo perro, duelo</p>
+                        
+                        <ul class="plan-features">
+                            <li>6 paseos guiados</li>
+                            <li>Ritmo progresivo</li>
+                            <li>Acompañamiento al tutor</li>
+                        </ul>
+                        
+                        <div class="plan-price">
+                            <span class="price-amount">S/ 120 – 150</span>
+                            <span class="price-period">pack completo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modalidades Especiales -->
+            <div class="special-modalities">
+                <h3>🐕 Modalidades Especiales</h3>
+                <div class="modalities-grid">
+                    <div class="modality-item">
+                        <p><strong>Paseo individual:</strong> incluido en packs</p>
+                    </div>
+                    <div class="modality-item">
+                        <p><strong>Paseo en dupla compatible:</strong> –10% del valor</p>
+                    </div>
+                    <div class="modality-item">
+                        <p><strong>Paseo terapéutico</strong> (derivado por vet/etólogo): precio personalizado</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Información Importante -->
+            <div class="important-info">
+                <h3>ℹ️ Información Importante</h3>
+                <div class="info-grid">
+                    <div class="info-item">✓ No se cobra por kilómetros</div>
+                    <div class="info-item">✓ No se fuerza socialización</div>
+                    <div class="info-item">✓ El perro manda el ritmo</div>
+                    <div class="info-item">✓ Seguridad, respeto y bienestar primero</div>
+                </div>
+                <p class="info-quote">Un paseo que calma vale más que uno que agota.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta">
+        <div class="container">
+            <div class="footer-cta-content">
+                <h3>DÍA NATURAL</h3>
+                <p class="tagline">Paseos con ciencia, respeto y bienestar.</p>
+                <p class="sub-tagline">Spin-off operativo del hub ZANAHOY-YA</p>
+                <a href="index.html" class="btn btn-outline btn-lg">Volver al Inicio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🥕</span>
+                        <span class="logo-text">Zanahoy-ya!</span>
+                    </div>
+                    <p class="footer-tagline">
+                        El primer Hub Veterinario Descentralizado del Perú
+                    </p>
+                    <p class="footer-copyright">
+                        © 2025 Zanahoy-ya! | Proyecto en validación social
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="index.html#hero">Inicio</a></li>
+                        <li><a href="index.html#about">Nosotros</a></li>
+                        <li><a href="index.html#profiles">Perfiles</a></li>
+                        <li><a href="index.html#services">Servicios</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="telemedicina.html">Telemedicina</a></li>
+                        <li><a href="ecommerce.html">Ecommerce 8D</a></li>
+                        <li><a href="dia-natural.html">Día Natural</a></li>
+                        <li><a href="index.html#services">Educación</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:yordyvillam@gmail.com">yordyvillam@gmail.com</a></li>
+                        <li><a href="mailto:zanahoyya@gmail.com">zanahoyya@gmail.com</a></li>
+                        <li><a href="https://wa.me/51979294509">WhatsApp: 979294509</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/forms.js"></script>
+</body>
+</html>

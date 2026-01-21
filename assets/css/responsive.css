@@ -1,0 +1,1176 @@
+/* ========================================
+   ZANAHOY-YA! - Responsive Styles
+   ======================================== */
+
+/* ==================== BREAKPOINTS ==================== */
+/*
+    xs: 0-575px (Mobile)
+    sm: 576-767px (Mobile Landscape)
+    md: 768-991px (Tablet)
+    lg: 992-1199px (Desktop)
+    xl: 1200px+ (Large Desktop)
+*/
+
+/* ==================== LARGE DESKTOP (1400px+) ==================== */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+    
+    .hero-title {
+        font-size: 5rem;
+    }
+    
+    .section-title {
+        font-size: 4rem;
+    }
+}
+
+/* ==================== DESKTOP (992px - 1199px) ==================== */
+@media (max-width: 1199px) {
+    :root {
+        --spacing-xl: 5rem;
+        --spacing-lg: 3rem;
+    }
+    
+    .hero-content {
+        gap: 3rem;
+    }
+    
+    .hero-visual {
+        height: 400px;
+    }
+    
+    .service-item {
+        gap: 2rem;
+    }
+    
+    .cta-card {
+        padding: 3rem;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 2rem;
+    }
+}
+
+/* ==================== TABLET (768px - 991px) ==================== */
+@media (max-width: 991px) {
+    :root {
+        --spacing-xl: 4rem;
+        --spacing-lg: 2.5rem;
+        --spacing-md: 1.5rem;
+    }
+    
+    /* Navigation */
+    .nav-menu {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        flex-direction: column;
+        padding: 2rem;
+        box-shadow: var(--shadow-lg);
+        transform: translateY(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: all var(--transition-base);
+        z-index: 999;
+        max-height: calc(100vh - 80px);
+        overflow-y: auto;
+    }
+    
+    .nav-menu.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav-link {
+        display: block;
+        padding: 1rem;
+        font-size: 1.125rem;
+    }
+    
+    .menu-toggle {
+        display: flex;
+    }
+    
+    .nav-actions .btn {
+        display: none;
+    }
+    
+    .nav-menu.active .btn-primary {
+        display: inline-flex;
+        width: 100%;
+        justify-content: center;
+        margin-top: 1rem;
+    }
+    
+    /* Hero */
+    .hero {
+        min-height: auto;
+        padding: 120px 0 60px;
+    }
+    
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+    }
+    
+    .hero-text {
+        order: 2;
+    }
+    
+    .hero-visual {
+        order: 1;
+        height: 350px;
+    }
+    
+    .hero-cta {
+        justify-content: center;
+    }
+    
+    .hero-stats {
+        justify-content: center;
+    }
+    
+    .scroll-indicator {
+        display: none;
+    }
+    
+    /* Mission */
+    .mission-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    /* Profiles */
+    .profiles-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    /* Services */
+    .service-item,
+    .service-item.reverse {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .service-item.reverse .service-visual,
+    .service-item.reverse .service-content {
+        order: initial;
+    }
+    
+    .service-visual {
+        height: 250px;
+    }
+    
+    .service-number {
+        font-size: 6rem;
+    }
+    
+    /* CTA */
+    .cta-card {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2.5rem;
+    }
+    
+    .cta-content h2 {
+        font-size: 2.5rem;
+    }
+    
+    .cta-visual {
+        height: 200px;
+    }
+    
+    /* Contact */
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+    
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+}
+
+/* ==================== MOBILE LANDSCAPE (576px - 767px) ==================== */
+@media (max-width: 767px) {
+    :root {
+        --spacing-xl: 3rem;
+        --spacing-lg: 2rem;
+        font-size: 15px;
+    }
+    
+    /* Typography */
+    h1 {
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+    
+    h3 {
+        font-size: 1.5rem;
+    }
+    
+    p {
+        font-size: 1rem;
+    }
+    
+    /* Navbar */
+    .navbar {
+        padding: 0.5rem 0;
+    }
+    
+    .logo {
+        font-size: 1.25rem;
+    }
+    
+    .logo-icon {
+        font-size: 1.5rem;
+    }
+    
+    /* Hero */
+    .hero {
+        padding: 100px 0 40px;
+    }
+    
+    .hero-visual {
+        height: 300px;
+    }
+    
+    .paw-icon {
+        font-size: 6rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-cta {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .hero-cta .btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .stat-label {
+        font-size: 0.75rem;
+    }
+    
+    /* Mission */
+    .mission-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .mission-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    /* Profiles */
+    .profiles-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-card {
+        padding: 2rem;
+    }
+    
+    /* Services */
+    .services-showcase {
+        gap: 3rem;
+    }
+    
+    .service-content h3 {
+        font-size: 1.5rem;
+    }
+    
+    /* CTA */
+    .cta-card {
+        padding: 2rem;
+        text-align: center;
+    }
+    
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+    
+    .cta-content p {
+        font-size: 1rem;
+    }
+    
+    .cta-info {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    /* Contact */
+    .contact-methods {
+        gap: 1rem;
+    }
+    
+    .contact-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.5rem;
+    }
+    
+    .social-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .social-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .contact-form-wrapper {
+        padding: 2rem;
+    }
+    
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .footer {
+        padding: var(--spacing-md) 0;
+    }
+}
+
+/* ==================== MOBILE (320px - 575px) ==================== */
+@media (max-width: 575px) {
+    :root {
+        --spacing-xl: 2.5rem;
+        --spacing-lg: 1.5rem;
+        --spacing-md: 1rem;
+        font-size: 14px;
+    }
+    
+    .container {
+        padding: 0 1rem;
+    }
+    
+    /* Buttons */
+    .btn {
+        padding: 0.875rem 1.5rem;
+        font-size: 0.875rem;
+    }
+    
+    .btn-lg {
+        padding: 1rem 2rem;
+        font-size: 1rem;
+    }
+    
+    /* Section */
+    section {
+        padding: var(--spacing-lg) 0;
+    }
+    
+    .section-header {
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .section-tag {
+        font-size: 0.75rem;
+        padding: 0.375rem 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.75rem;
+    }
+    
+    .section-description {
+        font-size: 1rem;
+    }
+    
+    /* Hero */
+    .hero-stats {
+        gap: 2rem;
+    }
+    
+    .stat-item {
+        flex: 1;
+        min-width: 80px;
+    }
+    
+    /* Mission */
+    .card-icon {
+        font-size: 3rem;
+    }
+    
+    .mission-card h3 {
+        font-size: 1.25rem;
+    }
+    
+    /* Profiles */
+    .profile-icon {
+        font-size: 3rem;
+    }
+    
+    .profile-header h3 {
+        font-size: 1.25rem;
+    }
+    
+    /* Services */
+    .service-visual {
+        height: 200px;
+    }
+    
+    .service-number {
+        font-size: 4rem;
+    }
+    
+    /* CTA */
+    .cta-content h2 {
+        font-size: 1.75rem;
+        margin-bottom: 1rem;
+    }
+    
+    .emoji {
+        font-size: 3rem;
+    }
+    
+    /* Forms */
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 0.75rem;
+        font-size: 0.875rem;
+    }
+    
+    /* Footer */
+    .footer-brand .logo {
+        font-size: 1.25rem;
+    }
+    
+    .footer-tagline {
+        font-size: 0.875rem;
+    }
+    
+    .footer-links h4 {
+        font-size: 1rem;
+    }
+}
+
+/* ==================== EXTRA SMALL MOBILE (< 375px) ==================== */
+@media (max-width: 374px) {
+    :root {
+        font-size: 13px;
+    }
+    
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .hero-stats {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: center;
+    }
+    
+    .stat-item {
+        text-align: center;
+    }
+}
+
+/* ==================== LANDSCAPE ORIENTATION ==================== */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        min-height: auto;
+        padding: 100px 0 40px;
+    }
+    
+    .hero-visual {
+        display: none;
+    }
+    
+    .scroll-indicator {
+        display: none;
+    }
+}
+
+/* ==================== PRINT STYLES ==================== */
+@media print {
+    .navbar,
+    .menu-toggle,
+    .scroll-indicator,
+    .btn,
+    .contact-form,
+    .social-icons,
+    .footer {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+        color: #000;
+    }
+    
+    .hero,
+    section {
+        page-break-inside: avoid;
+    }
+    
+    a {
+        text-decoration: underline;
+    }
+    
+    a[href]::after {
+        content: " (" attr(href) ")";
+    }
+}
+
+/* ==================== HIGH CONTRAST MODE ==================== */
+@media (prefers-contrast: high) {
+    :root {
+        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+        --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+        --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+    }
+    
+    .btn {
+        border-width: 3px;
+    }
+    
+    .card {
+        border: 2px solid var(--dark);
+    }
+}
+
+/* ==================== DARK MODE (Future Implementation) ==================== */
+@media (prefers-color-scheme: dark) {
+    /* This can be implemented later if needed */
+    /*
+    :root {
+        --dark: #F8F9FA;
+        --white: #1A1A2E;
+        --light-gray: #2C2C3E;
+    }
+    */
+}
+
+/* ==================== TELEMEDICINA PAGE RESPONSIVE ==================== */
+@media (max-width: 1199px) {
+    .professionals-grid {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 991px) {
+    .telemedicina-hero {
+        min-height: 50vh;
+    }
+    
+    .features-showcase {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 767px) {
+    .professional-card {
+        padding: 2rem;
+    }
+    
+    .professional-avatar-circle {
+        width: 80px;
+        height: 80px;
+        font-size: 2.5rem;
+    }
+    
+    .professional-info h3 {
+        font-size: 1.5rem;
+    }
+    
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .benefit-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .feature-column,
+    .feature-highlight {
+        padding: 2rem;
+    }
+    
+    .feature-highlight h3 {
+        font-size: 1.5rem;
+    }
+    
+    .cta-wrapper h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 575px) {
+    .telemedicina-hero {
+        padding-top: 100px;
+    }
+    
+    .hero-content.centered {
+        padding: 2rem 0;
+    }
+    
+    .professional-card {
+        padding: 1.5rem;
+    }
+    
+    .professional-contact {
+        padding-top: 1.5rem;
+    }
+    
+    .professional-contact .contact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.25rem;
+    }
+    
+    .lead-text {
+        font-size: 1.0625rem;
+    }
+    
+    .benefit-number {
+        font-size: 2.5rem;
+    }
+    
+    .benefit-card h4 {
+        font-size: 1.125rem;
+    }
+    
+    .cta-wrapper h2 {
+        font-size: 1.75rem;
+    }
+    
+    .cta-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .cta-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .feature-column,
+    .feature-highlight {
+        padding: 1.5rem;
+    }
+    
+    .footer-cta-content h3 {
+        font-size: 1.75rem;
+    }
+}
+
+/* ==================== ECOMMERCE PAGE RESPONSIVE ==================== */
+@media (max-width: 1199px) {
+    .dimensions-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+}
+
+@media (max-width: 991px) {
+    .ecommerce-hero {
+        min-height: 50vh;
+    }
+    
+    .store-info {
+        grid-template-columns: 1fr;
+    }
+    
+    .channels-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .dimensions-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .dimension-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .products-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .category-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .ficha-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .store-details,
+    .store-benefits {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 575px) {
+    .ecommerce-hero {
+        padding-top: 100px;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.125rem;
+    }
+    
+    .product-category.full-width {
+        padding: 2rem 1.5rem;
+    }
+    
+    .dimension-number {
+        font-size: 2.5rem;
+    }
+    
+    .dimension-card h3 {
+        font-size: 1.125rem;
+    }
+    
+    .category-header h3 {
+        font-size: 1.5rem;
+    }
+    
+    .product-item {
+        padding: 1.25rem;
+    }
+    
+    .subcategory-title {
+        font-size: 1.25rem;
+    }
+    
+    .ficha-content h3 {
+        font-size: 1.75rem;
+    }
+    
+    .store-details,
+    .store-benefits {
+        padding: 1.5rem;
+    }
+    
+    .channel-card {
+        padding: 2rem 1.5rem;
+    }
+}
+
+/* ==================== DÍA NATURAL PAGE RESPONSIVE ==================== */
+@media (max-width: 1199px) {
+    .comparison-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 991px) {
+    .dia-natural-hero {
+        min-height: 55vh;
+    }
+    
+    .philosophy-items {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .philosophy-divider {
+        transform: rotate(90deg);
+    }
+    
+    .dimensions-walk-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-info {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .info-divider {
+        display: none;
+    }
+    
+    .philosophy-box {
+        padding: 2rem;
+    }
+    
+    .philosophy-item p {
+        font-size: 1.5rem;
+    }
+    
+    .comparison-box {
+        padding: 2rem;
+    }
+    
+    .dimensions-walk-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .ideal-for-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .no-do-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .services-walk-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .duration-options {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .duration-option {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .training-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-cta-info {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    .dia-natural-hero {
+        padding-top: 100px;
+    }
+    
+    .philosophy-box {
+        padding: 1.5rem;
+    }
+    
+    .philosophy-box h3 {
+        font-size: 1.5rem;
+    }
+    
+    .comparison-box {
+        padding: 1.5rem;
+    }
+    
+    .dimension-walk-card {
+        padding: 1.5rem;
+    }
+    
+    .ideal-card {
+        padding: 1.5rem;
+    }
+    
+    .service-walk-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .duration-info h3 {
+        font-size: 1.5rem;
+    }
+    
+    .duration-option {
+        padding: 1.5rem 2rem;
+    }
+    
+    .duration-time {
+        font-size: 1.5rem;
+    }
+    
+    .training-card {
+        padding: 1.5rem;
+    }
+    
+    .promise-text {
+        padding: 2rem;
+    }
+    
+    .promise-content h2 {
+        font-size: 2rem;
+    }
+    
+    .promise-highlight {
+        font-size: 1.5rem;
+    }
+    
+    .contact-cta-wrapper h2 {
+        font-size: 2rem;
+    }
+    
+    .contact-info-item {
+        padding: 2rem 1.5rem;
+    }
+    
+    /* Pricing Section */
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .category-title {
+        font-size: 1.75rem;
+    }
+    
+    .special-modalities {
+        grid-template-columns: 1fr;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ==================== EDUCACI�N RESPONSIVE STYLES ==================== */
+
+/* Desktop (max-width: 1199px) */
+@media (max-width: 1199px) {
+    .educacion-hero {
+        min-height: 50vh;
+        padding: 7rem 0 3rem;
+    }
+    
+    .dimensions-education-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .course-card {
+        padding: 2.5rem;
+    }
+    
+    .course-card h3 {
+        font-size: 1.8rem;
+    }
+    
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .commitment-content h2 {
+        font-size: 2.2rem;
+    }
+}
+
+/* Tablet (max-width: 991px) */
+@media (max-width: 991px) {
+    .educacion-hero {
+        padding: 6rem 0 2rem;
+    }
+    
+    .audience-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .dimensions-education-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .course-card h3 {
+        font-size: 1.6rem;
+    }
+    
+    .commitment-text {
+        font-size: 1.1rem;
+    }
+}
+
+/* Mobile Landscape (max-width: 767px) */
+@media (max-width: 767px) {
+    .educacion-hero .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .philosophy-content {
+        padding: 0 1rem;
+    }
+    
+    .audience-section {
+        padding: 2rem;
+    }
+    
+    .audience-grid {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+    
+    .dimensions-education-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .methodology-note {
+        padding: 2rem;
+    }
+    
+    .course-card {
+        padding: 2rem;
+    }
+    
+    .course-card h3 {
+        font-size: 1.5rem;
+    }
+    
+    .course-info {
+        padding: 1.5rem;
+    }
+    
+    .learning-item {
+        padding: 1rem;
+    }
+    
+    .commitment-section {
+        padding: 3rem 0;
+    }
+    
+    .commitment-content h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Mobile (max-width: 575px) */
+@media (max-width: 575px) {
+    .educacion-hero {
+        min-height: 40vh;
+        padding: 5rem 0 2rem;
+    }
+    
+    .educacion-hero .hero-title {
+        font-size: 2rem;
+    }
+    
+    .educacion-hero .hero-description {
+        font-size: 1rem;
+    }
+    
+    .lead-text {
+        font-size: 1.05rem;
+    }
+    
+    .audience-section h3 {
+        font-size: 1.3rem;
+    }
+    
+    .audience-item {
+        padding: 1rem;
+        font-size: 0.95rem;
+    }
+    
+    .dimension-education-card {
+        padding: 1.5rem;
+    }
+    
+    .dimension-number {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+        top: -12px;
+        right: 1rem;
+        border: 2px solid white;
+    }
+    
+    .methodology-note {
+        padding: 1.5rem;
+    }
+    
+    .course-card {
+        padding: 1.5rem;
+    }
+    
+    .course-badge {
+        font-size: 0.85rem;
+        padding: 0.4rem 1rem;
+    }
+    
+    .course-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .course-subtitle {
+        font-size: 1.05rem;
+    }
+    
+    .course-description {
+        font-size: 1rem;
+    }
+    
+    .course-info h4 {
+        font-size: 1.15rem;
+    }
+    
+    .course-learning h4 {
+        font-size: 1.15rem;
+    }
+    
+    .learning-item {
+        padding: 0.8rem;
+    }
+    
+    .learning-item .check {
+        font-size: 1.1rem;
+    }
+    
+    .btn-lg {
+        padding: 0.8rem 1.5rem;
+        font-size: 1rem;
+    }
+    
+    .commitment-content h2 {
+        font-size: 1.6rem;
+    }
+    
+    .commitment-text {
+        font-size: 1.05rem;
+    }
+    
+    .footer-cta-content h3 {
+        font-size: 1.6rem;
+    }
+}

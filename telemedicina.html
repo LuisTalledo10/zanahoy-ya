@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Teleorientación Veterinaria ZANAHOY-YA! - Consulta veterinaria profesional desde cualquier lugar del Perú.">
+    <meta name="keywords" content="veterinaria, telemedicina veterinaria, consulta online, Perú, mascotas">
+    <meta name="author" content="Zanahoy-ya!">
+    
+    <title>Teleorientación Veterinaria | Zanahoy-ya!</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html#hero">
+                        <span class="logo-icon">🥕</span>
+                        <span class="logo-text">Zanahoy-ya!</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html#hero" class="nav-link">Inicio</a></li>
+                    <li><a href="index.html#about" class="nav-link">Nosotros</a></li>
+                    <li><a href="index.html#profiles" class="nav-link">Perfiles</a></li>
+                    <li><a href="index.html#services" class="nav-link">Servicios</a></li>
+                    <li class="nav-select-wrapper">
+                        <select class="nav-select" id="servicesSelect" onchange="if(this.value) window.location.href=this.value">
+                            <option value="">Nuestros Servicios</option>
+                            <option value="telemedicina.html" selected>Telemedicina</option>
+                            <option value="ecommerce.html">Ecommerce 8D</option>
+                            <option value="dia-natural.html#precios">Día Natural</option>
+                            <option value="educacion.html">Educación</option>
+                        </select>
+                    </li>
+                    <li><a href="index.html#contact" class="nav-link">Contacto</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="index.html#register" class="btn btn-primary">Únete Ahora</a>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero telemedicina-hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content centered">
+                <div class="hero-text centered">
+                    <span class="badge">Teleorientación Veterinaria</span>
+                    <h1 class="hero-title">
+                        ZANAHOY-YA!
+                    </h1>
+                    <p class="hero-description">
+                        Consulta veterinaria empática, rápida y profesional desde cualquier lugar del Perú.<br>
+                        Cuidamos la salud de tu mascota y te guiamos con precisión, empatía y responsabilidad.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profesionales Section -->
+    <section class="professionals-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Nuestro Equipo</span>
+                <h2 class="section-title">
+                    Profesionales <span class="gradient-text">Certificados</span>
+                </h2>
+            </div>
+            
+            <div class="professionals-grid">
+                <!-- Dr. Yordano -->
+                <div class="professional-card">
+                    <div class="professional-avatar-wrapper">
+                        <div class="professional-avatar-circle">Y</div>
+                    </div>
+                    <div class="professional-info">
+                        <h3>Dr. Yordano Villalobos</h3>
+                        <p class="professional-degree">UPAO - UNMSM</p>
+                        <p class="professional-location">Trujillo, Perú</p>
+                    </div>
+                    <p class="professional-bio">
+                        Enfoque en comportamiento animal, bienestar integral y orientación clínica.
+                    </p>
+                    <div class="professional-contact">
+                        <div class="contact-item">
+                            <span class="contact-label">WhatsApp:</span>
+                            <a href="https://wa.me/51979294509" target="_blank" class="contact-value">+51 979294509</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Email:</span>
+                            <a href="mailto:yordyvillam@gmail.com" class="contact-value">yordyvillam@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dra. Janny -->
+                <div class="professional-card">
+                    <div class="professional-avatar-wrapper">
+                        <div class="professional-avatar-circle">J</div>
+                    </div>
+                    <div class="professional-info">
+                        <h3>Dra. Janny Cruz</h3>
+                        <p class="professional-degree">UPAO</p>
+                        <p class="professional-location">Lima, Perú</p>
+                    </div>
+                    <p class="professional-bio">
+                        Veterinaria con experiencia en medicina interna de pequeños animales, dermatología y animales exóticos. Colaboradora educativa y digital.
+                    </p>
+                    <div class="professional-contact">
+                        <div class="contact-item">
+                            <span class="contact-label">WhatsApp:</span>
+                            <a href="https://wa.me/51924838542" target="_blank" class="contact-value">+51 924838542</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Email:</span>
+                            <a href="mailto:zanahoyya@gmail.com" class="contact-value">zanahoyya@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section class="services-info-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Nuestro Servicio</span>
+                <h2 class="section-title">
+                    ¿Qué <span class="gradient-text">Ofrecemos?</span>
+                </h2>
+            </div>
+            
+            <div class="content-wrapper">
+                <p class="lead-text">
+                    Nuestro servicio de teleorientación veterinaria brinda acompañamiento clínico, conductual y preventivo para mascotas de todo el país. Evaluamos síntomas, guiamos decisiones seguras y ayudamos a los tutores a actuar rápido sin exponer a sus animales innecesariamente.
+                </p>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-number">01</div>
+                        <h4>Evaluación Inicial</h4>
+                        <p>Por videollamada o WhatsApp con diagnóstico profesional</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-number">02</div>
+                        <h4>Seguimiento Clínico</h4>
+                        <p>Digital y personalizado para cada caso</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-number">03</div>
+                        <h4>Orientación Integral</h4>
+                        <p>En comportamiento, nutrición y primeros auxilios</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-number">04</div>
+                        <h4>Derivación Local</h4>
+                        <p>A clínicas cercanas cuando se requiere atención presencial</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="orientation-cta-section">
+        <div class="container">
+            <div class="cta-wrapper">
+                <h2>Solicita tu Orientación Ahora</h2>
+                <p>Contacta directamente con nuestros profesionales</p>
+                
+                <div class="cta-grid">
+                    <a href="https://wa.me/51979294509?text=Hola,%20necesito%20orientación%20veterinaria" target="_blank" class="cta-card">
+                        <div class="cta-header">
+                            <h4>Dr. Yordano Villalobos</h4>
+                            <span class="cta-badge">Disponible</span>
+                        </div>
+                        <p>Orientación en comportamiento y bienestar integral</p>
+                        <span class="cta-action">Contactar por WhatsApp →</span>
+                    </a>
+                    
+                    <a href="https://wa.me/51924838542?text=Hola,%20necesito%20orientación%20veterinaria" target="_blank" class="cta-card">
+                        <div class="cta-header">
+                            <h4>Dra. Janny Cruz</h4>
+                            <span class="cta-badge">Disponible</span>
+                        </div>
+                        <p>Especialista en medicina interna y dermatología</p>
+                        <span class="cta-action">Contactar por WhatsApp →</span>
+                    </a>
+                </div>
+                
+                <div class="secondary-cta">
+                    <a href="index.html#register" class="btn btn-outline btn-lg">Registrar mi Mascota para Seguimiento</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Historias Digitales Section -->
+    <section class="digital-stories-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Innovación</span>
+                <h2 class="section-title">
+                    Historias Digitales <span class="gradient-text">ZANAHOY-YA!</span>
+                </h2>
+            </div>
+            
+            <div class="stories-content">
+                <p class="lead-text">
+                    Cada mascota atendida genera un avatar digital único, donde se registran su historia clínica, evolución y notificaciones automáticas para su tutor. Muy pronto, los tutores podrán acceder a su panel personalizado para seguir el progreso de su mascota dentro del ecosistema ZANAHOY-YA!.
+                </p>
+                
+                <div class="features-showcase">
+                    <div class="feature-column">
+                        <h4>Visualiza tu mascota-avatar con:</h4>
+                        <ul class="features-list">
+                            <li>Nombre y edad</li>
+                            <li>Color o rasgos físicos</li>
+                            <li>Salud y comportamiento</li>
+                            <li>Recomendaciones personalizadas</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-highlight">
+                        <h3>Avatar Digital para Cada Paciente</h3>
+                        <p>
+                            <strong>Gamificado</strong> por cada acción que el tutor hace a favor de su bienestar animal (chequeos, medicina, paseos, compra de accesorios, etc.) con <strong>notificaciones gratuitas</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta">
+        <div class="container">
+            <div class="footer-cta-content">
+                <h3>ZANAHOY-YA! Hub Veterinario</h3>
+                <p class="tagline">Cuidamos su vida, guiamos la tuya.</p>
+                <a href="index.html" class="btn btn-primary btn-lg">Volver al Inicio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🥕</span>
+                        <span class="logo-text">Zanahoy-ya!</span>
+                    </div>
+                    <p class="footer-tagline">
+                        El primer Hub Veterinario Descentralizado del Perú
+                    </p>
+                    <p class="footer-copyright">
+                        © 2025 Zanahoy-ya! | Proyecto en validación social
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="index.html#hero">Inicio</a></li>
+                        <li><a href="index.html#about">Nosotros</a></li>
+                        <li><a href="index.html#profiles">Perfiles</a></li>
+                        <li><a href="index.html#services">Servicios</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="telemedicina.html">Telemedicina</a></li>
+                        <li><a href="ecommerce.html">Ecommerce 8D</a></li>
+                        <li><a href="dia-natural.html">Día Natural</a></li>
+                        <li><a href="index.html#services">Educación</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:yordyvillam@gmail.com">yordyvillam@gmail.com</a></li>
+                        <li><a href="mailto:zanahoyya@gmail.com">zanahoyya@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/forms.js"></script>
+</body>
+</html>

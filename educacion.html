@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Educación ZANAHOY-YA! - Cursos gratuitos y contenido educativo sobre bienestar animal, primeros auxilios y cuidado responsable de mascotas.">
+    <meta name="keywords" content="educación veterinaria, cursos gratis, bienestar animal, primeros auxilios, perros, gatos, Perú">
+    <meta name="author" content="Zanahoy-ya!">
+    
+    <title>Educación | Zanahoy-ya!</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html#hero">
+                        <span class="logo-icon">🥕</span>
+                        <span class="logo-text">Zanahoy-ya!</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html#hero" class="nav-link">Inicio</a></li>
+                    <li><a href="index.html#about" class="nav-link">Nosotros</a></li>
+                    <li><a href="index.html#profiles" class="nav-link">Perfiles</a></li>
+                    <li><a href="index.html#services" class="nav-link">Servicios</a></li>
+                    <li class="nav-select-wrapper">
+                        <select class="nav-select" id="servicesSelect" onchange="if(this.value) window.location.href=this.value">
+                            <option value="">Nuestros Servicios</option>
+                            <option value="telemedicina.html">Telemedicina</option>
+                            <option value="ecommerce.html">Ecommerce 8D</option>
+                            <option value="dia-natural.html#precios">Día Natural</option>
+                            <option value="educacion.html" selected>Educación</option>
+                        </select>
+                    </li>
+                    <li><a href="index.html#contact" class="nav-link">Contacto</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="index.html#register" class="btn btn-primary">Únete Ahora</a>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero educacion-hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content centered">
+                <div class="hero-text centered">
+                    <span class="badge">Educación Abierta</span>
+                    <h1 class="hero-title">
+                        Conocimiento para el <span class="gradient-text">Bienestar Animal</span>
+                    </h1>
+                    <p class="hero-description">
+                        Educación abierta para cuidar mejor a los animales y fortalecer el vínculo humano-animal.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filosofía Section -->
+    <section class="philosophy-education-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Nuestra Visión</span>
+                <h2 class="section-title">
+                    Más que <span class="gradient-text">Atención Clínica</span>
+                </h2>
+            </div>
+            
+            <div class="philosophy-content">
+                <p class="lead-text">
+                    En ZANAHOY-YA creemos que el bienestar animal no depende solo de la atención clínica, sino también del conocimiento accesible, la prevención y la comprensión del animal como ser cognitivo, emocional y social, integrado en su entorno y vínculos.
+                </p>
+                
+                <div class="audience-section">
+                    <h3>¿Para Quién es Este Contenido?</h3>
+                    <div class="audience-grid">
+                        <div class="audience-item">Tutores responsables</div>
+                        <div class="audience-item">Cuidadores profesionales</div>
+                        <div class="audience-item">Paseadores certificados</div>
+                        <div class="audience-item">Groomers</div>
+                        <div class="audience-item">Educadores</div>
+                        <div class="audience-item">Apasionados por los animales</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8 Dimensiones Section -->
+    <section class="dimensions-education-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Nuestro Enfoque</span>
+                <h2 class="section-title">
+                    Bienestar Animal en <span class="gradient-text">8 Dimensiones</span>
+                </h2>
+                <p class="section-description">
+                    Modelo integral que considera al animal como un individuo con emociones, cognición, agencia y vínculos, integrado en su entorno.
+                </p>
+            </div>
+            
+            <div class="dimensions-education-grid">
+                <div class="dimension-education-card">
+                    <div class="dimension-number">01</div>
+                    <h4>Comportamiento</h4>
+                    <p>Conductas naturales y señales de bienestar</p>
+                </div>
+                
+                <div class="dimension-education-card">
+                    <div class="dimension-number">02</div>
+                    <h4>Entorno</h4>
+                    <p>Espacio físico, social y sensorial</p>
+                </div>
+                
+                <div class="dimension-education-card">
+                    <div class="dimension-number">03</div>
+                    <h4>Cognición</h4>
+                    <p>Aprendizaje, memoria y toma de decisiones</p>
+                </div>
+                
+                <div class="dimension-education-card">
+                    <div class="dimension-number">04</div>
+                    <h4>Emoción</h4>
+                    <p>Estados emocionales y manejo del estrés</p>
+                </div>
+                
+                <div class="dimension-education-card">
+                    <div class="dimension-number">05</div>
+                    <h4>Agencia</h4>
+                    <p>Capacidad de elegir e interactuar</p>
+                </div>
+                
+                <div class="dimension-education-card">
+                    <div class="dimension-number">06</div>
+                    <h4>Vínculo</h4>
+                    <p>Relación humano-animal basada en confianza</p>
+                </div>
+                
+                <div class="dimension-education-card">
+                    <div class="dimension-number">07</div>
+                    <h4>Expresión Significativa</h4>
+                    <p>Juego, identidad, rituales, exploración y descanso</p>
+                </div>
+                
+                <div class="dimension-education-card">
+                    <div class="dimension-number">08</div>
+                    <h4>Soberanía</h4>
+                    <p>Respeto al animal como individuo</p>
+                </div>
+            </div>
+
+            <div class="methodology-note">
+                <p>Este enfoque guía todas las acciones del hub ZANAHOY-YA.</p>
+                <p class="research-credit">Basado en el trabajo pionero e integrador de <strong>Dr. Yordano Villalobos</strong> de Perú.</p>
+                <a href="https://doi.org/10.13140/RG.2.2.24937.20324" target="_blank" class="btn btn-outline">Ver Publicación Científica</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cursos Section -->
+    <section class="courses-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Cursos Gratuitos</span>
+                <h2 class="section-title">
+                    Cursos Destacados en <span class="gradient-text">YouTube</span>
+                </h2>
+            </div>
+            
+            <!-- Curso 1 -->
+            <div class="course-card featured">
+                <div class="course-badge">Curso Abierto</div>
+                <div class="course-content">
+                    <h3>Primeros Auxilios y Bienestar Animal en Perros y Gatos</h3>
+                    <p class="course-description">
+                        Curso gratuito orientado a personas que conviven o trabajan con animales y desean actuar con mayor seguridad y conciencia ante situaciones cotidianas y de emergencia.
+                    </p>
+                    
+                    <div class="course-info">
+                        <h4>¿A Quién Está Dirigido?</h4>
+                        <ul class="course-audience">
+                            <li>Dueños y tutores de mascotas</li>
+                            <li>Cuidadores, paseadores y groomers</li>
+                            <li>Público general</li>
+                        </ul>
+                    </div>
+
+                    <div class="course-learning">
+                        <h4>Aprenderás a:</h4>
+                        <div class="learning-grid">
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Reconocer signos de alerta en perros y gatos</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Saber qué hacer y qué NO hacer ante emergencias básicas</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Aplicar principios básicos de primeros auxilios</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Reducir estrés y sufrimiento en situaciones críticas</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Integrar el bienestar animal en la vida diaria</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-cta">
+                        <a href="https://www.youtube.com/watch?v=3UY24QZ441o&t=4794s" target="_blank" class="btn btn-primary btn-lg">Ver Curso en YouTube</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Curso 2 -->
+            <div class="course-card featured">
+                <div class="course-badge">Clase 02</div>
+                <div class="course-content">
+                    <h3>Cómo Cuidar a Perros y Gatos en Fiestas de Fin de Año</h3>
+                    <p class="course-subtitle">Prevención del estrés, ansiedad y sufrimiento animal desde un enfoque de bienestar integral</p>
+                    <p class="course-description">
+                        Las fiestas de fin de año pueden ser altamente estresantes para perros y gatos debido a fuegos artificiales, música fuerte, visitas, cambios ambientales y desorganización del entorno. Este curso entrega herramientas seguras, basadas en ciencia y bienestar animal, evitando prácticas riesgosas o medicalización innecesaria.
+                    </p>
+                    
+                    <div class="course-info">
+                        <h4>¿A Quién Está Dirigido?</h4>
+                        <ul class="course-audience">
+                            <li>Tutores y dueños de perros y gatos</li>
+                            <li>Cuidadores, paseadores y groomers</li>
+                            <li>Familias con niños y animales</li>
+                            <li>Público general interesado en bienestar animal</li>
+                        </ul>
+                    </div>
+
+                    <div class="course-learning">
+                        <h4>¿Qué Aprenderás?</h4>
+                        <div class="learning-grid">
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Detectar signos tempranos de estrés, miedo y ansiedad</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Diferenciar sedación farmacológica de alternativas seguras</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Opciones complementarias: feromonas, fitoterapia, manejo ambiental</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Señales corporales: miedo, ansiedad, calma, frustración, bienestar</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Comprender la ansiedad y su relación con experiencias traumáticas</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Entender el dolor animal desde una mirada neural, inmune y somática</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>Aplicar el modelo de las 8 dimensiones en situaciones reales</p>
+                            </div>
+                            <div class="learning-item">
+                                <span class="check">✓</span>
+                                <p>El rol del tutor como agente de regulación emocional</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-cta">
+                        <a href="https://www.youtube.com/watch?v=tuG0FgW7QfI" target="_blank" class="btn btn-primary btn-lg">Ver Curso en YouTube</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compromiso Section -->
+    <section class="commitment-section">
+        <div class="container">
+            <div class="commitment-content">
+                <h2>Aprender para Cuidar Mejor</h2>
+                <p class="commitment-text">
+                    Compartir conocimiento es una forma directa de mejorar la calidad de vida de los animales y fortalecer el vínculo con las personas que los cuidan.
+                </p>
+                <p class="commitment-text">
+                    La educación continua es una de las bases de ZANAHOY-YA como hub veterinario descentralizado, y seguirá creciendo con nuevos cursos y contenidos abiertos.
+                </p>
+                <a href="https://www.youtube.com/@zanahoyya" target="_blank" class="btn btn-primary btn-lg">Visitar Canal de YouTube</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta">
+        <div class="container">
+            <div class="footer-cta-content">
+                <h3>Educación Continua ZANAHOY-YA</h3>
+                <p class="tagline">Conocimiento accesible, prevención y comprensión del animal como ser integral.</p>
+                <a href="index.html" class="btn btn-outline btn-lg">Volver al Inicio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🥕</span>
+                        <span class="logo-text">Zanahoy-ya!</span>
+                    </div>
+                    <p class="footer-tagline">
+                        El primer Hub Veterinario Descentralizado del Perú
+                    </p>
+                    <p class="footer-copyright">
+                        © 2025 Zanahoy-ya! | Proyecto en validación social
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="index.html#hero">Inicio</a></li>
+                        <li><a href="index.html#about">Nosotros</a></li>
+                        <li><a href="index.html#profiles">Perfiles</a></li>
+                        <li><a href="index.html#services">Servicios</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="telemedicina.html">Telemedicina</a></li>
+                        <li><a href="ecommerce.html">Ecommerce 8D</a></li>
+                        <li><a href="dia-natural.html">Día Natural</a></li>
+                        <li><a href="educacion.html">Educación</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:yordyvillam@gmail.com">yordyvillam@gmail.com</a></li>
+                        <li><a href="mailto:zanahoyya@gmail.com">zanahoyya@gmail.com</a></li>
+                        <li><a href="https://wa.me/51979294509">WhatsApp: 979294509</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/forms.js"></script>
+</body>
+</html>

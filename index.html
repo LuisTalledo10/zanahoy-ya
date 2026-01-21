@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ZANAHOY-YA! - El primer Hub Veterinario Descentralizado del Perú. Conectamos veterinarios, dueños de mascotas y amantes de animales.">
+    <meta name="keywords" content="veterinaria, telemedicina veterinaria, hub veterinario, Perú, mascotas">
+    <meta name="author" content="Zanahoy-ya!">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="ZANAHOY-YA! - Hub Veterinario Descentralizado">
+    <meta property="og:description" content="Conectamos a veterinarios, dueños de mascotas y amantes de animales en una red de bienestar y tecnología.">
+    <meta property="og:type" content="website">
+    
+    <title>Zanahoy-ya! | Hub Veterinario Descentralizado del Perú</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="#hero">
+                        <span class="logo-icon">🥕</span>
+                        <span class="logo-text">Zanahoy-ya!</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#hero" class="nav-link active">Inicio</a></li>
+                    <li><a href="#about" class="nav-link">Nosotros</a></li>
+                    <li><a href="#profiles" class="nav-link">Perfiles</a></li>
+                    <li><a href="#services" class="nav-link">Servicios</a></li>
+                    <li class="nav-select-wrapper">
+                        <select class="nav-select" id="servicesSelect" onchange="if(this.value) window.location.href=this.value">
+                            <option value="">Nuestros Servicios</option>
+                            <option value="telemedicina.html">Telemedicina</option>
+                            <option value="ecommerce.html">Ecommerce 8D</option>
+                            <option value="dia-natural.html#precios">Día Natural</option>
+                            <option value="educacion.html">Educación</option>
+                        </select>
+                    </li>
+                    <li><a href="#contact" class="nav-link">Contacto</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="#register" class="btn btn-primary">Únete Ahora</a>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="animated-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="badge">🐾 Innovación Veterinaria</span>
+                    <h1 class="hero-title">
+                        El Primer <span class="gradient-text">Hub Veterinario</span> 
+                        Descentralizado del Perú
+                    </h1>
+                    <p class="hero-description">
+                        Conectamos a veterinarios, dueños de mascotas, emprendedores y amantes de los animales 
+                        en una sola red de bienestar, tecnología y aprendizaje.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#register" class="btn btn-primary btn-lg">
+                            Ser Parte del Hub
+                            <span class="btn-icon">→</span>
+                        </a>
+                        <a href="#about" class="btn btn-outline btn-lg">
+                            Conocer Más
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Usuarios</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Veterinarios</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Disponibilidad</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <div class="visual-content">
+                            <div class="paw-icon">🐾</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission" id="about">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Nuestra Misión</span>
+                <h2 class="section-title">
+                    Transformando el <span class="gradient-text">Bienestar Animal</span>
+                </h2>
+                <p class="section-description">
+                    Crear un ecosistema veterinario descentralizado, ético y colaborativo, 
+                    que impulse el bienestar animal en todo el Perú.
+                </p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="mission-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Inclusivo</h3>
+                    <p>Un espacio donde todos pueden aportar, aprender y crecer juntos.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="card-icon">🌱</div>
+                    <h3>Sostenible</h3>
+                    <p>Modelo económico que beneficia a toda la comunidad veterinaria.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="card-icon">🧠</div>
+                    <h3>Pet-Cognitivo</h3>
+                    <p>Centrado en el bienestar integral de nuestras mascotas.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="card-icon">🤝</div>
+                    <h3>Colaborativo</h3>
+                    <p>Red descentralizada que conecta a toda la industria.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Profiles Section -->
+    <section class="profiles" id="profiles">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">¿Quién Eres?</span>
+                <h2 class="section-title">
+                    Encuentra tu <span class="gradient-text">Espacio</span>
+                </h2>
+                <p class="section-description">
+                    Selecciona tu perfil y descubre cómo podemos ayudarte
+                </p>
+            </div>
+            
+            <div class="profiles-grid">
+                <!-- Profile 1: Pet Owner -->
+                <div class="profile-card" data-color="orange">
+                    <div class="profile-header">
+                        <div class="profile-icon">🏠</div>
+                        <h3>Soy Dueño de Mascota</h3>
+                    </div>
+                    <p class="profile-description">
+                        Quiero aprender sobre salud, conducta y servicios veterinarios confiables.
+                    </p>
+                    <div class="profile-services">
+                        <h4>Servicios Disponibles:</h4>
+                        <ul>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Teleorientación médica
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Ecommerce 8D
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Paseadores certificados
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="#register" class="btn btn-profile">Explorar Servicios</a>
+                </div>
+
+                <!-- Profile 2: Veterinarian -->
+                <div class="profile-card" data-color="purple">
+                    <div class="profile-header">
+                        <div class="profile-icon">👨‍⚕️</div>
+                        <h3>Soy Veterinario</h3>
+                    </div>
+                    <p class="profile-description">
+                        Me interesa telemedicina, educación continua y nuevas oportunidades.
+                    </p>
+                    <div class="profile-services">
+                        <h4>Beneficios:</h4>
+                        <ul>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Plataforma de telemedicina
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Formación continua
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Red profesional
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="#register" class="btn btn-profile">Unirse al Hub</a>
+                </div>
+
+                <!-- Profile 3: Industry -->
+                <div class="profile-card" data-color="cyan">
+                    <div class="profile-header">
+                        <div class="profile-icon">🏢</div>
+                        <h3>Soy Actor de la Industria</h3>
+                    </div>
+                    <p class="profile-description">
+                        Tengo un negocio o tecnología y quiero colaborar con el hub.
+                    </p>
+                    <div class="profile-services">
+                        <h4>Oportunidades:</h4>
+                        <ul>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Alianzas estratégicas
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Integración tecnológica
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Expansión de mercado
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="#register" class="btn btn-profile">Colaborar</a>
+                </div>
+
+                <!-- Profile 4: Enthusiast -->
+                <div class="profile-card" data-color="green">
+                    <div class="profile-header">
+                        <div class="profile-icon">❤️</div>
+                        <h3>Quiero Aprender</h3>
+                    </div>
+                    <p class="profile-description">
+                        Me apasiona el bienestar animal y deseo integrarme al movimiento.
+                    </p>
+                    <div class="profile-services">
+                        <h4>Acceso a:</h4>
+                        <ul>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Canal educativo
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Comunidad activa
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                Eventos y talleres
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="#register" class="btn btn-profile">Participar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Nuestros Servicios</span>
+                <h2 class="section-title">
+                    ¿Qué estamos <span class="gradient-text">Construyendo?</span>
+                </h2>
+                <p class="section-description">
+                    Un ecosistema completo para el bienestar animal
+                </p>
+            </div>
+            
+            <div class="services-showcase">
+                <div class="service-item">
+                    <div class="service-visual">
+                        <div class="service-number">01</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Telemedicina Veterinaria</h3>
+                        <p>Consultas online 24/7 con veterinarios certificados. Orientación médica inmediata para tus mascotas.</p>
+                        <ul class="feature-list">
+                            <li>Consultas en tiempo real</li>
+                            <li>Seguimiento de casos</li>
+                            <li>Recetas digitales</li>
+                        </ul>
+                        <a href="telemedicina.html" class="btn btn-outline">Ver Más →</a>
+                    </div>
+                </div>
+
+                <div class="service-item reverse">
+                    <div class="service-visual">
+                        <div class="service-number">02</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Ecommerce 8D</h3>
+                        <p>Plataforma de comercio para productos y servicios veterinarios con garantía de calidad.</p>
+                        <ul class="feature-list">
+                            <li>Productos certificados</li>
+                            <li>Envío a domicilio</li>
+                            <li>Precios competitivos</li>
+                        </ul>
+                        <a href="ecommerce.html" class="btn btn-outline">Ver Más →</a>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-visual">
+                        <div class="service-number">03</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Educación Continua</h3>
+                        <p>Cursos, talleres y contenido educativo para profesionales y amantes de animales.</p>
+                        <ul class="feature-list">
+                            <li>Certificaciones profesionales</li>
+                            <li>Webinars especializados</li>
+                            <li>Biblioteca de recursos</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-item reverse">
+                    <div class="service-visual">
+                        <div class="service-number">04</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Red de Colaboración</h3>
+                        <p>Conecta con profesionales, encuentra oportunidades y haz crecer tu negocio.</p>
+                        <ul class="feature-list">
+                            <li>Networking profesional</li>
+                            <li>Oportunidades laborales</li>
+                            <li>Alianzas estratégicas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2>Únete a la Revolución Veterinaria</h2>
+                    <p>
+                        Sé parte del primer hub veterinario descentralizado del Perú. 
+                        Tu opinión ayudará a diseñar una red que transforme el bienestar animal.
+                    </p>
+                    <div class="cta-actions">
+                        <a href="https://forms.gle/snuGJNNGF8nnZ2Za7" target="_blank" class="btn btn-primary btn-lg">
+                            Registrarme Ahora
+                            <span class="btn-icon">→</span>
+                        </a>
+                    </div>
+                    <div class="cta-info">
+                        <span>🚀 Proyecto en validación social</span>
+                        <span>🌟 Empezamos desde Trujillo</span>
+                        <span>🇵🇪 Vamos por todo el Perú</span>
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <div class="floating-element">
+                        <span class="emoji">🐶</span>
+                    </div>
+                    <div class="floating-element delay-1">
+                        <span class="emoji">🐱</span>
+                    </div>
+                    <div class="floating-element delay-2">
+                        <span class="emoji">🐰</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Contáctanos</h2>
+                    <p>¿Tienes preguntas? Estamos aquí para ayudarte.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:yordyvillam@gmail.com">yordyvillam@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-details">
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/51979294509" target="_blank">+51 979 294 509</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Ubicación</h4>
+                                <p>Trujillo - Lima, Perú</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h4>Síguenos</h4>
+                        <div class="social-icons">
+                            <a href="https://instagram.com/zanahoyyapetshop" target="_blank" class="social-icon" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                            <a href="https://linkedin.com/company/hub-vet-zanahoy-ya" target="_blank" class="social-icon" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </a>
+                            <a href="https://tiktok.com/@zanahoyya.store" target="_blank" class="social-icon" aria-label="TikTok">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+                                </svg>
+                            </a>
+                            <a href="https://youtube.com/@zanahoyya" target="_blank" class="social-icon" aria-label="YouTube">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="profile">Perfil</label>
+                            <select id="profile" name="profile" required>
+                                <option value="">Selecciona tu perfil</option>
+                                <option value="owner">Dueño de Mascota</option>
+                                <option value="vet">Veterinario</option>
+                                <option value="industry">Actor de la Industria</option>
+                                <option value="enthusiast">Apasionado de Animales</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Enviar Mensaje
+                            <span class="btn-icon">→</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🥕</span>
+                        <span class="logo-text">Zanahoy-ya!</span>
+                    </div>
+                    <p class="footer-tagline">
+                        El primer Hub Veterinario Descentralizado del Perú
+                    </p>
+                    <p class="footer-copyright">
+                        © 2025 Zanahoy-ya! | Proyecto en validación social
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#hero">Inicio</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#profiles">Perfiles</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="telemedicina.html">Telemedicina</a></li>
+                        <li><a href="ecommerce.html">Ecommerce 8D</a></li>
+                        <li><a href="dia-natural.html">Día Natural</a></li>
+                        <li><a href="#services">Educación</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#privacy">Política de Privacidad</a></li>
+                        <li><a href="#terms">Términos y Condiciones</a></li>
+                        <li><a href="#cookies">Política de Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/forms.js"></script>
+</body>
+</html>

@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ecommerce 8D ZANAHOY-YA! - Tienda virtual de productos curados bajo un modelo de bienestar animal en 8 dimensiones.">
+    <meta name="keywords" content="ecommerce, productos veterinarios, bienestar animal, pet shop, Trujillo, Perú">
+    <meta name="author" content="Zanahoy-ya!">
+    
+    <title>Ecommerce 8D | Zanahoy-ya!</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html#hero">
+                        <span class="logo-icon">🥕</span>
+                        <span class="logo-text">Zanahoy-ya!</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html#hero" class="nav-link">Inicio</a></li>
+                    <li><a href="index.html#about" class="nav-link">Nosotros</a></li>
+                    <li><a href="index.html#profiles" class="nav-link">Perfiles</a></li>
+                    <li><a href="index.html#services" class="nav-link">Servicios</a></li>
+                    <li class="nav-select-wrapper">
+                        <select class="nav-select" id="servicesSelect" onchange="if(this.value) window.location.href=this.value">
+                            <option value="">Nuestros Servicios</option>
+                            <option value="telemedicina.html">Telemedicina</option>
+                            <option value="ecommerce.html" selected>Ecommerce 8D</option>
+                            <option value="dia-natural.html#precios">Día Natural</option>
+                            <option value="educacion.html">Educación</option>
+                        </select>
+                    </li>
+                    <li><a href="index.html#contact" class="nav-link">Contacto</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="index.html#register" class="btn btn-primary">Únete Ahora</a>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero ecommerce-hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content centered">
+                <div class="hero-text centered">
+                    <span class="badge">Ecommerce 8D</span>
+                    <h1 class="hero-title">
+                        ZANAHOY-YA!
+                    </h1>
+                    <p class="hero-subtitle">Bienestar Animal Pet-Cognitive-Centered</p>
+                    <p class="hero-description">
+                        Tienda virtual de productos curados bajo un modelo de bienestar animal en 8 dimensiones, integrando salud, cognición, emoción y vínculo humano-animal.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concepto Section -->
+    <section class="concept-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Nuestro Enfoque</span>
+                <h2 class="section-title">
+                    Comprar con Criterio de <span class="gradient-text">Bienestar</span>
+                </h2>
+            </div>
+            
+            <div class="concept-content">
+                <p class="lead-text">
+                    Ecommerce 8D es la propuesta de ZANAHOY-YA para ofrecer productos curados bajo un modelo de bienestar animal en 8 dimensiones. Aquí no vendemos productos por categorías tradicionales, sino por impacto real en la vida del animal.
+                </p>
+                <p class="lead-text">
+                    Cada producto está seleccionado y explicado según su función principal de bienestar, siguiendo una ficha 8D clara y responsable.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8 Dimensiones Section -->
+    <section class="dimensions-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Modelo Pet Cognitive Centered</span>
+                <h2 class="section-title">
+                    Las 8 Dimensiones del <span class="gradient-text">Bienestar Animal</span>
+                </h2>
+                <p class="section-description">
+                    Un mismo producto puede aportar a varias dimensiones, pero siempre se clasifica por su beneficio principal.
+                </p>
+            </div>
+            
+            <div class="dimensions-grid">
+                <div class="dimension-card">
+                    <div class="dimension-number">01</div>
+                    <h3>Comportamiento</h3>
+                    <p>Productos que ayudan a regular conductas y reducir estrés</p>
+                </div>
+                
+                <div class="dimension-card">
+                    <div class="dimension-number">02</div>
+                    <h3>Entorno</h3>
+                    <p>Interacción segura con el espacio urbano y social</p>
+                </div>
+                
+                <div class="dimension-card">
+                    <div class="dimension-number">03</div>
+                    <h3>Cognición</h3>
+                    <p>Estimulación mental y aprendizaje básico</p>
+                </div>
+                
+                <div class="dimension-card">
+                    <div class="dimension-number">04</div>
+                    <h3>Emoción</h3>
+                    <p>Reducción de estrés y experiencias de cuidado positivas</p>
+                </div>
+                
+                <div class="dimension-card">
+                    <div class="dimension-number">05</div>
+                    <h3>Agencia</h3>
+                    <p>Favorecen movimiento, elección y exploración guiada</p>
+                </div>
+                
+                <div class="dimension-card">
+                    <div class="dimension-number">06</div>
+                    <h3>Vínculo</h3>
+                    <p>Productos que fortalecen la relación tutor-animal</p>
+                </div>
+                
+                <div class="dimension-card">
+                    <div class="dimension-number">07</div>
+                    <h3>Expresión Significativa</h3>
+                    <p>Juego, masticación y rutinas naturales</p>
+                </div>
+                
+                <div class="dimension-card">
+                    <div class="dimension-number">08</div>
+                    <h3>Soberanía</h3>
+                    <p>Salud, nutrición y prevención</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Catálogo</span>
+                <h2 class="section-title">
+                    Productos Disponibles <span class="gradient-text">Ecommerce 8D</span>
+                </h2>
+            </div>
+            
+            <!-- Comportamiento -->
+            <div class="product-category">
+                <div class="category-header">
+                    <div class="category-badge">Dimensión 01</div>
+                    <h3>Comportamiento</h3>
+                </div>
+                <div class="products-list">
+                    <div class="product-item">
+                        <h4>Bozal tipo cesto</h4>
+                        <p class="product-size">Talla L</p>
+                        <p class="product-price">S/ 16</p>
+                        <a href="https://zanahoyya.myshopify.com/products/bozal-tipo-cesta-grande-talla-l" target="_blank" class="btn btn-outline btn-sm">Ver Producto</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Entorno -->
+            <div class="product-category">
+                <div class="category-header">
+                    <div class="category-badge">Dimensión 02</div>
+                    <h3>Entorno</h3>
+                </div>
+                <div class="products-list">
+                    <div class="product-item">
+                        <h4>Correas de colores</h4>
+                        <p class="product-price">S/ 20</p>
+                    </div>
+                    <div class="product-item">
+                        <h4>Correas verdes claro</h4>
+                        <p class="product-price">S/ 20</p>
+                    </div>
+                    <div class="product-item">
+                        <h4>Correas rojas con soga</h4>
+                        <p class="product-size">Talla L</p>
+                        <p class="product-price">S/ 35</p>
+                    </div>
+                    <div class="product-item">
+                        <h4>Collar diseño militar</h4>
+                        <p class="product-size">Talla XL</p>
+                        <p class="product-price">S/ 23</p>
+                    </div>
+                    <div class="product-item">
+                        <h4>Arnés azul M</h4>
+                        <p class="product-size">Hasta 10 kg</p>
+                        <p class="product-price">S/ 30</p>
+                    </div>
+                    <div class="product-item">
+                        <h4>Platos para mascota</h4>
+                        <p class="product-price">S/ 9</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cognición -->
+            <div class="product-category">
+                <div class="category-header">
+                    <div class="category-badge">Dimensión 03</div>
+                    <h3>Cognición</h3>
+                </div>
+                <p class="category-note">Actualmente integrada a productos de uso conductual como mordedores. Próximamente se incorporarán juguetes cognitivos y servicio de aprendizaje de comandos.</p>
+            </div>
+
+            <!-- Emoción -->
+            <div class="product-category">
+                <div class="category-header">
+                    <div class="category-badge">Dimensión 04</div>
+                    <h3>Emoción</h3>
+                </div>
+                <div class="products-list">
+                    <div class="product-item">
+                        <h4>Shampoo Harz para cachorros</h4>
+                        <p class="product-price">S/ 40</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Agencia -->
+            <div class="product-category">
+                <div class="category-header">
+                    <div class="category-badge">Dimensión 05</div>
+                    <h3>Agencia</h3>
+                </div>
+                <div class="products-list">
+                    <div class="product-item">
+                        <h4>Arnés azul M</h4>
+                        <p>Sistema de paseo no restrictivo</p>
+                    </div>
+                    <div class="product-item">
+                        <h4>Correas especiales</h4>
+                        <p>Sistemas de paseo seguros y cómodos</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vínculo -->
+            <div class="product-category">
+                <div class="category-header">
+                    <div class="category-badge">Dimensión 06</div>
+                    <h3>Vínculo</h3>
+                </div>
+                <div class="products-list">
+                    <div class="product-item">
+                        <h4>Paté Brit Care sabor pavo</h4>
+                        <p class="product-price">S/ 21</p>
+                    </div>
+                    <div class="product-item">
+                        <h4>Alimentación asistida</h4>
+                        <p>Servicio personalizado</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Expresión Significativa -->
+            <div class="product-category">
+                <div class="category-header">
+                    <div class="category-badge">Dimensión 07</div>
+                    <h3>Expresión Significativa</h3>
+                </div>
+                <div class="products-list">
+                    <div class="product-item">
+                        <h4>Hueso mordedor</h4>
+                        <p class="product-price">S/ 10</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soberanía -->
+            <div class="product-category full-width">
+                <div class="category-header">
+                    <div class="category-badge">Dimensión 08</div>
+                    <h3>Soberanía - Salud, Nutrición y Prevención</h3>
+                </div>
+                
+                <div class="subcategory">
+                    <h4 class="subcategory-title">Alimentación</h4>
+                    <div class="products-list">
+                        <div class="product-item featured">
+                            <h4>Cambo cordero cachorro</h4>
+                            <p class="product-size">Raza mediana y grande</p>
+                            <p class="product-price">S/ 55</p>
+                            <a href="https://zanahoyya.myshopify.com/products/1-bolsa-de-cambo-cordero-cachorro-raza-mediana-y-grande" target="_blank" class="btn btn-outline btn-sm">Ver Producto</a>
+                        </div>
+                        <div class="product-item featured">
+                            <h4>Cambo cordero adulto</h4>
+                            <p class="product-size">Razas pequeñas</p>
+                            <p class="product-price">S/ 55</p>
+                            <a href="https://zanahoyya.myshopify.com/products/1-bolsa-de-cambo-cordero-adulto-raza-pequena" target="_blank" class="btn btn-outline btn-sm">Ver Producto</a>
+                        </div>
+                        <div class="product-item">
+                            <h4>Cambo salmón</h4>
+                            <p class="product-price">S/ 60</p>
+                        </div>
+                        <div class="product-item featured">
+                            <h4>Cambo cachorro Pawner</h4>
+                            <p class="product-price">S/ 20</p>
+                            <a href="https://zanahoyya.myshopify.com/products/1-bolsa-de-pawner-pollo-y-carne-cachorro-todas-las-razas" target="_blank" class="btn btn-outline btn-sm">Ver Producto</a>
+                        </div>
+                        <div class="product-item">
+                            <h4>Cambo gato esterilizado</h4>
+                            <p class="product-price">S/ 80</p>
+                        </div>
+                        <div class="product-item">
+                            <h4>Brit Care Premium cordero</h4>
+                            <p class="product-size">Medium 3 kg</p>
+                            <p class="product-price">S/ 75</p>
+                        </div>
+                        <div class="product-item">
+                            <h4>Brit Care Premium pollo</h4>
+                            <p class="product-size">Small 3 kg</p>
+                            <p class="product-price">S/ 65</p>
+                        </div>
+                        <div class="product-item">
+                            <h4>Brit Care Renal gato</h4>
+                            <p class="product-size">1 kg</p>
+                            <p class="product-price">S/ 100</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subcategory">
+                    <h4 class="subcategory-title">Prevención y Cuidado Veterinario</h4>
+                    <div class="products-list">
+                        <div class="product-item featured">
+                            <h4>Nexgard</h4>
+                            <p class="product-size">4,1 - 10 kg</p>
+                            <p class="product-price">S/ 50</p>
+                            <a href="https://zanahoyya.myshopify.com/products/nexgard-tableta-antipulgas-para-perros-de-4-1-a-10-kg" target="_blank" class="btn btn-outline btn-sm">Ver Producto</a>
+                        </div>
+                        <div class="product-item featured">
+                            <h4>Total Full antiparasitario</h4>
+                            <p class="product-size">15 ml</p>
+                            <p class="product-price">S/ 50</p>
+                            <p class="product-extra">Aplicación asistida: S/ 4 por ml</p>
+                            <a href="https://zanahoyya.myshopify.com/products/total-full-antiparasitario-interno-perro-de-hasta-15kg" target="_blank" class="btn btn-outline btn-sm">Ver Producto</a>
+                        </div>
+                        <div class="product-item">
+                            <h4>Bonavit suspensión</h4>
+                            <p class="product-size">120 ml</p>
+                            <p class="product-price">S/ 35</p>
+                            <p class="product-extra">Aplicación asistida: S/ 1.50 por ml</p>
+                        </div>
+                        <div class="product-item">
+                            <h4>Doxitel 200</h4>
+                            <p class="product-size">Tabletas</p>
+                            <p class="product-price">S/ 3 c/u</p>
+                        </div>
+                        <div class="product-item">
+                            <h4>Floxatel 100</h4>
+                            <p class="product-size">Tabletas</p>
+                            <p class="product-price">S/ 3.50 c/u</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ficha 8D -->
+    <section class="ficha-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Metodología</span>
+                <h2 class="section-title">
+                    ¿Cómo Leer Nuestros <span class="gradient-text">Productos?</span>
+                </h2>
+            </div>
+            
+            <div class="ficha-content">
+                <h3>Ficha 8D ZANAHOY-YA</h3>
+                <p class="lead-text">Cada producto sigue esta lógica:</p>
+                
+                <div class="ficha-grid">
+                    <div class="ficha-item">
+                        <div class="ficha-icon">✓</div>
+                        <h4>Dimensión principal de bienestar</h4>
+                    </div>
+                    <div class="ficha-item">
+                        <div class="ficha-icon">✓</div>
+                        <h4>Beneficio real para el animal</h4>
+                    </div>
+                    <div class="ficha-item">
+                        <div class="ficha-icon">✓</div>
+                        <h4>Uso responsable</h4>
+                    </div>
+                    <div class="ficha-item">
+                        <div class="ficha-icon">✓</div>
+                        <h4>Recomendación curada</h4>
+                    </div>
+                </div>
+                
+                <p class="ficha-note">Esto nos permite educar mientras vendemos, y acompañar mejor a cada tutor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pet Shop Físico -->
+    <section class="physical-store-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Visítanos</span>
+                <h2 class="section-title">
+                    Pet Shop Físico <span class="gradient-text">Trujillo</span>
+                </h2>
+            </div>
+            
+            <div class="store-content">
+                <p class="lead-text">
+                    ZANAHOY-YA cuenta con un pet shop físico y operativo en la ciudad de Trujillo, conectado al ecosistema del hub, ubicado en una zona urbana con parque y comunidad activa de dueños de mascotas.
+                </p>
+                
+                <div class="store-info">
+                    <div class="store-details">
+                        <h4>Dirección</h4>
+                        <p>Urb. Los Pinos Calles Los Cisnes 256<br>Trujillo, Perú</p>
+                        <a href="https://maps.app.goo.gl/Qk2zJmsvayLPnriE9" target="_blank" class="btn btn-primary">Ver en Google Maps</a>
+                    </div>
+                    <div class="store-benefits">
+                        <h4>Garantizamos</h4>
+                        <ul>
+                            <li>Stock real disponible</li>
+                            <li>Atención directa y personalizada</li>
+                            <li>Acompañamiento en la compra</li>
+                            <li>Asesoría en bienestar animal</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Canales de Venta -->
+    <section class="channels-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Compra con Nosotros</span>
+                <h2 class="section-title">
+                    Canales de <span class="gradient-text">Venta</span>
+                </h2>
+            </div>
+            
+            <div class="channels-grid">
+                <div class="channel-card">
+                    <h4>Atención Presencial</h4>
+                    <p>Visítanos en nuestro pet shop en Trujillo para una experiencia completa</p>
+                </div>
+                
+                <div class="channel-card">
+                    <h4>Redes Sociales</h4>
+                    <div class="social-links-list">
+                        <a href="https://www.instagram.com/zanahoyyapetshop/" target="_blank" class="social-link">Instagram</a>
+                        <a href="https://www.tiktok.com/@zanahoyya.store" target="_blank" class="social-link">TikTok</a>
+                    </div>
+                </div>
+                
+                <div class="channel-card">
+                    <h4>Coordinación Directa</h4>
+                    <p>Contacta con el equipo ZANAHOY-YA para pedidos y consultas</p>
+                </div>
+                
+                <div class="channel-card">
+                    <h4>Ecommerce Digital 8D</h4>
+                    <p>Integración futura de plataforma online completa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta">
+        <div class="container">
+            <div class="footer-cta-content">
+                <h3>Comprar Menos, Elegir Mejor</h3>
+                <p class="tagline">El Ecommerce 8D no promueve consumo impulsivo. Promueve decisiones informadas, bienestar animal y comunidad.</p>
+                <a href="index.html" class="btn btn-primary btn-lg">Volver al Inicio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🥕</span>
+                        <span class="logo-text">Zanahoy-ya!</span>
+                    </div>
+                    <p class="footer-tagline">
+                        El primer Hub Veterinario Descentralizado del Perú
+                    </p>
+                    <p class="footer-copyright">
+                        © 2025 Zanahoy-ya! | Proyecto en validación social
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="index.html#hero">Inicio</a></li>
+                        <li><a href="index.html#about">Nosotros</a></li>
+                        <li><a href="index.html#profiles">Perfiles</a></li>
+                        <li><a href="index.html#services">Servicios</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="telemedicina.html">Telemedicina</a></li>
+                        <li><a href="ecommerce.html">Ecommerce 8D</a></li>
+                        <li><a href="dia-natural.html">Día Natural</a></li>
+                        <li><a href="educacion.html">Educación</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:yordyvillam@gmail.com">yordyvillam@gmail.com</a></li>
+                        <li><a href="mailto:zanahoyya@gmail.com">zanahoyya@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/forms.js"></script>
+</body>
+</html>
